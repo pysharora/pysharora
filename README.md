@@ -116,8 +116,8 @@ $ git commit -m "ok NOW it's fixed"
 <br/>
 
 <p align="center">
-  <b>Want to talk code, product or mountains?</b><br/>
-  <a href="https://calendly.com/pysharora">Book 30 minutes</a> and I'll tell you about the third theme.
+  <b>Want to talk code, product or travel?</b><br/>
+  <a href="https://calendly.com/pysharora">Book 30 minutes</a> and I might tell you about the third theme.
 </p>
 
 <img src="assets/footer.svg" width="100%" alt="Mountains > beaches" />
