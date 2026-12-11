@@ -62,7 +62,7 @@ I'm half engineer and half project manager. I like building interactive front en
 ## Stack I reach for
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,nodejs,html,css,tailwind,git,github,vercel,figma&perline=12" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,js,ts,python,fastapi,nodejs,html,css,tailwind,git,github,vercel,figma&perline=10" alt="Tech stack" />
 </p>
 
 <p>
